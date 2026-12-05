@@ -123,6 +123,9 @@ imaginary:
     registry: ghcr.io
     repository: nextcloud-releases/aio-imaginary
     tag: "20261202_125732"
+  # /health takes 2-4s under load; the 1s default restart-loops it.
+  readinessProbe: { timeoutSeconds: 5 }
+  livenessProbe: { timeoutSeconds: 5 }
   securityContext:
     runAsUser: 1000
     runAsNonRoot: true
@@ -166,3 +169,4 @@ resources:
 
 startupProbe:
   enabled: true
+  failureThreshold: 90   # 15m: upgrades outlast the default 5.5m and get killed mid-occ
