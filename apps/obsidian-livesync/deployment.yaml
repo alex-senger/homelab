@@ -28,7 +28,7 @@ spec:
       containers:
         - name: couchdb
           # renovate: datasource=docker depName=docker.io/couchdb
-          image: docker.io/couchdb:3.5.2.1
+          image: docker.io/couchdb:3.5.3
           ports:
             - containerPort: 5984
           env:
