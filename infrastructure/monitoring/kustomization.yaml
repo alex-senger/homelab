@@ -20,7 +20,7 @@ resources:
 helmCharts:
   - name: victoria-metrics-k8s-stack
     repo: https://victoriametrics.github.io/helm-charts/
-    version: 0.96.0
+    version: 0.99.1
     releaseName: vm
     namespace: monitoring
     valuesFile: values.yaml
