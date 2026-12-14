@@ -57,4 +57,4 @@ unattended_origins_patterns:
 
 # website (Renovate bumps tag + digest; deploy: ansible-playbook playbook.yml -K --tags website)
 # renovate: datasource=docker depName=ghcr.io/alex-senger/personal-website
-website_image: ghcr.io/alex-senger/personal-website:v1.1.3@sha256:fff98843050dcac277b990e79e204fda8bf510df919b51fd68fb9c23343d35d2
+website_image: ghcr.io/alex-senger/personal-website:v1.2.0@sha256:a58a60781df648ab8985b34f0e450b08c71b52a30d1b1778f7515d287fd331d7
