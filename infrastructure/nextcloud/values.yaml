@@ -1,6 +1,6 @@
 image:
   repository: nextcloud
-  tag: 35.0.3-apache
+  tag: 35.0.4-apache
 
 replicaCount: 1
 
@@ -65,7 +65,7 @@ nextcloud:
           key: password
   extraSidecarContainers:
     - name: notify-push
-      image: docker.io/nextcloud:35.0.3-apache
+      image: docker.io/nextcloud:35.0.4-apache
       command:
         - sh
         - -c
